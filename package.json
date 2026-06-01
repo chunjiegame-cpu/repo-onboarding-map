@@ -1,0 +1,42 @@
+{
+  "name": "repo-onboarding-map",
+  "version": "0.1.0",
+  "description": "Generate a practical onboarding map for an unfamiliar repository.",
+  "type": "module",
+  "bin": {
+    "repo-map": "./bin/repo-map.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "cli",
+    "github",
+    "open-source",
+    "onboarding",
+    "repository",
+    "developer-tools"
+  ],
+  "author": "chunjiegame-cpu",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chunjiegame-cpu/repo-onboarding-map.git"
+  },
+  "bugs": {
+    "url": "https://github.com/chunjiegame-cpu/repo-onboarding-map/issues"
+  },
+  "homepage": "https://github.com/chunjiegame-cpu/repo-onboarding-map#readme",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}

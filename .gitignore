@@ -1,0 +1,5 @@
+node_modules/
+coverage/
+*.log
+ONBOARDING.md
+.DS_Store
